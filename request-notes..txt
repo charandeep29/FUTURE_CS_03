@@ -1,0 +1,15 @@
+Postman collection export will be added later.
+
+Tested APIs:
+1. GET https://jsonplaceholder.typicode.com/users
+2. POST https://jsonplaceholder.typicode.com/posts
+3. GET https://reqres.in/api/users
+
+Methods tested:
+- GET
+- POST
+
+Security checks performed:
+- Authentication testing
+- Input validation testing
+- Response analysis
